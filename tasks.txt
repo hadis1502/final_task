@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Gym",
+    "priority": "low",
+    "isDone": false
+  },
+  {
+    "id": 2,
+    "title": "Buy a laptop",
+    "priority": "high",
+    "isDone": true
+  },
+  {
+    "id": 3,
+    "title": "Сходить в магазин",
+    "priority": "high",
+    "isDone": true
+  },
+  {
+    "id": 4,
+    "title": "Вынести мусор",
+    "priority": "high",
+    "isDone": true
+  },
+  {
+    "id": 5,
+    "title": "Купить елку",
+    "priority": "high",
+    "isDone": true
+  },
+  {
+    "id": 6,
+    "title": "Слепить снеговика",
+    "priority": "low",
+    "isDone": false
+  },
+  {
+    "id": 7,
+    "title": "Все нормально работает",
+    "priority": "high",
+    "isDone": true
+  }
+]
